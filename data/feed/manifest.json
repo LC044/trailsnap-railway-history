@@ -1,51 +1,42 @@
 {
   "schema_version": 2,
   "station_dates_version": 1,
-  "sequence": 28,
-  "generated_at": "2026-11-28T05:42:52.545Z",
+  "sequence": 29,
+  "generated_at": "2026-11-29T04:15:58.428Z",
   "metadata": {
-    "query_date": "2026-11-28",
-    "observed_date": "2026-11-28",
+    "query_date": "2026-11-29",
+    "observed_date": "2026-11-29",
     "test_mode": false,
     "replay": false,
     "stations": 3423,
     "station_changes": {
-      "added": [
-        "淮北西",
-        "马鞍山南",
-        "固镇南",
-        "含山",
-        "利辛",
-        "蒙城",
-        "双堆集",
-        "宿州西",
-        "颍泉北",
-        "郑蒲港"
-      ],
+      "added": [],
       "renamed": [],
       "removed": []
     },
-    "enumerated_codes": 15945,
-    "enumerated_train_nos": 12318,
-    "details_ok": 12318,
-    "details_failed": 0,
-    "details_unavailable": 0,
-    "complete": true,
+    "enumerated_codes": 16300,
+    "enumerated_train_nos": 12619,
+    "details_ok": 12618,
+    "details_failed": 1,
+    "details_unavailable": 1,
+    "complete": false,
     "gps_stations": 3410,
     "gps_source": "bundled seed (not freshly fetched)",
-    "failed_train_nos": []
+    "failed_train_nos": [
+      "41000V547600"
+    ]
   },
   "coverage": {
     "stations": 3423,
-    "trains": 20147,
-    "trains_with_timetable": 20146
+    "trains": 20198,
+    "trains_with_timetable": 20197
   },
   "snapshot": {
-    "sequence": 28,
-    "file": "packs/99e5109e1e5384dffb10915440acb83d581fc5e1b5a0cc0009432118e096ddb0.json.gz",
-    "sha256": "99e5109e1e5384dffb10915440acb83d581fc5e1b5a0cc0009432118e096ddb0",
-    "bytes": 9002516,
-    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-99e5109e1e5384dffb10915440acb83d581fc5e1b5a0cc0009432118e096ddb0/99e5109e1e5384dffb10915440acb83d581fc5e1b5a0cc0009432118e096ddb0.json.gz"
+    "sequence": 29,
+    "file": "packs/9d16d753ada461df51fec0a7c408e0c6016a974a5acba8aadda7fd5c37af3265.json.gz",
+    "sha256": "9d16d753ada461df51fec0a7c408e0c6016a974a5acba8aadda7fd5c37af3265",
+    "bytes": 9027957,
+    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-9d16d753ada461df51fec0a7c408e0c6016a974a5acba8aadda7fd5c37af3265/9d16d753ada461df51fec0a7c408e0c6016a974a5acba8aadda7fd5c37af3265.json.gz"
   },
   "deltas": [
     {
@@ -271,6 +262,12 @@
       "file": "packs/7894917415b1369cc0e7501fe622ace7d881271eee5e0364cbb484417ea647ee.json.gz",
       "sha256": "7894917415b1369cc0e7501fe622ace7d881271eee5e0364cbb484417ea647ee",
       "bytes": 721007
+    },
+    {
+      "sequence": 29,
+      "file": "packs/b02a332f7b1ce36c466ed0a3ec8b7139f40e21bbe901bb119d68ab331e61defa.json.gz",
+      "sha256": "b02a332f7b1ce36c466ed0a3ec8b7139f40e21bbe901bb119d68ab331e61defa",
+      "bytes": 256579
     }
   ]
 }
