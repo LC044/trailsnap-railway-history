@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "station_dates_version": 1,
-  "sequence": 29,
-  "generated_at": "2026-11-29T04:15:58.428Z",
+  "sequence": 30,
+  "generated_at": "2026-11-30T05:07:26.211Z",
   "metadata": {
-    "query_date": "2026-11-29",
-    "observed_date": "2026-11-29",
+    "query_date": "2026-11-30",
+    "observed_date": "2026-11-30",
     "test_mode": false,
     "replay": false,
     "stations": 3423,
@@ -14,29 +14,27 @@
       "renamed": [],
       "removed": []
     },
-    "enumerated_codes": 16300,
-    "enumerated_train_nos": 12619,
-    "details_ok": 12618,
-    "details_failed": 1,
-    "details_unavailable": 1,
-    "complete": false,
+    "enumerated_codes": 15622,
+    "enumerated_train_nos": 12041,
+    "details_ok": 12041,
+    "details_failed": 0,
+    "details_unavailable": 0,
+    "complete": true,
     "gps_stations": 3410,
     "gps_source": "bundled seed (not freshly fetched)",
-    "failed_train_nos": [
-      "41000V547600"
-    ]
+    "failed_train_nos": []
   },
   "coverage": {
     "stations": 3423,
-    "trains": 20198,
-    "trains_with_timetable": 20197
+    "trains": 20220,
+    "trains_with_timetable": 20219
   },
   "snapshot": {
-    "sequence": 29,
-    "file": "packs/9d16d753ada461df51fec0a7c408e0c6016a974a5acba8aadda7fd5c37af3265.json.gz",
-    "sha256": "9d16d753ada461df51fec0a7c408e0c6016a974a5acba8aadda7fd5c37af3265",
-    "bytes": 9027957,
-    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-9d16d753ada461df51fec0a7c408e0c6016a974a5acba8aadda7fd5c37af3265/9d16d753ada461df51fec0a7c408e0c6016a974a5acba8aadda7fd5c37af3265.json.gz"
+    "sequence": 30,
+    "file": "packs/ac31bd0102759808acc6cc145bc5ca5fcf25353da2b250dc7f1872c2f8e6b612.json.gz",
+    "sha256": "ac31bd0102759808acc6cc145bc5ca5fcf25353da2b250dc7f1872c2f8e6b612",
+    "bytes": 9033144,
+    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-ac31bd0102759808acc6cc145bc5ca5fcf25353da2b250dc7f1872c2f8e6b612/ac31bd0102759808acc6cc145bc5ca5fcf25353da2b250dc7f1872c2f8e6b612.json.gz"
   },
   "deltas": [
     {
@@ -268,6 +266,12 @@
       "file": "packs/b02a332f7b1ce36c466ed0a3ec8b7139f40e21bbe901bb119d68ab331e61defa.json.gz",
       "sha256": "b02a332f7b1ce36c466ed0a3ec8b7139f40e21bbe901bb119d68ab331e61defa",
       "bytes": 256579
+    },
+    {
+      "sequence": 30,
+      "file": "packs/fe782e7d974dfe22340e3b440b789bc291e15c10ec56c7f19f9af917b79be43d.json.gz",
+      "sha256": "fe782e7d974dfe22340e3b440b789bc291e15c10ec56c7f19f9af917b79be43d",
+      "bytes": 232865
     }
   ]
 }
