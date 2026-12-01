@@ -1,6 +1,6 @@
 {
-  "query_date": "2026-11-30",
-  "observed_date": "2026-11-30",
+  "query_date": "2026-12-01",
+  "observed_date": "2026-12-01",
   "test_mode": false,
   "replay": false,
   "stations": 3423,
@@ -9,9 +9,9 @@
     "renamed": [],
     "removed": []
   },
-  "enumerated_codes": 15622,
-  "enumerated_train_nos": 12041,
-  "details_ok": 12041,
+  "enumerated_codes": 15301,
+  "enumerated_train_nos": 11781,
+  "details_ok": 11781,
   "details_failed": 0,
   "details_unavailable": 0,
   "complete": true,

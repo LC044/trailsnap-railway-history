@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "station_dates_version": 1,
-  "sequence": 30,
-  "generated_at": "2026-11-30T05:07:26.211Z",
+  "sequence": 31,
+  "generated_at": "2026-12-01T12:52:05.157Z",
   "metadata": {
-    "query_date": "2026-11-30",
-    "observed_date": "2026-11-30",
+    "query_date": "2026-12-01",
+    "observed_date": "2026-12-01",
     "test_mode": false,
     "replay": false,
     "stations": 3423,
@@ -14,9 +14,9 @@
       "renamed": [],
       "removed": []
     },
-    "enumerated_codes": 15622,
-    "enumerated_train_nos": 12041,
-    "details_ok": 12041,
+    "enumerated_codes": 15301,
+    "enumerated_train_nos": 11781,
+    "details_ok": 11781,
     "details_failed": 0,
     "details_unavailable": 0,
     "complete": true,
@@ -26,15 +26,15 @@
   },
   "coverage": {
     "stations": 3423,
-    "trains": 20220,
-    "trains_with_timetable": 20219
+    "trains": 20242,
+    "trains_with_timetable": 20241
   },
   "snapshot": {
-    "sequence": 30,
-    "file": "packs/ac31bd0102759808acc6cc145bc5ca5fcf25353da2b250dc7f1872c2f8e6b612.json.gz",
-    "sha256": "ac31bd0102759808acc6cc145bc5ca5fcf25353da2b250dc7f1872c2f8e6b612",
-    "bytes": 9033144,
-    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-ac31bd0102759808acc6cc145bc5ca5fcf25353da2b250dc7f1872c2f8e6b612/ac31bd0102759808acc6cc145bc5ca5fcf25353da2b250dc7f1872c2f8e6b612.json.gz"
+    "sequence": 31,
+    "file": "packs/7201d0792c8a31b0535aa106240beca2b0ca0a75dbf4b2603b31636b353396d9.json.gz",
+    "sha256": "7201d0792c8a31b0535aa106240beca2b0ca0a75dbf4b2603b31636b353396d9",
+    "bytes": 9054589,
+    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-7201d0792c8a31b0535aa106240beca2b0ca0a75dbf4b2603b31636b353396d9/7201d0792c8a31b0535aa106240beca2b0ca0a75dbf4b2603b31636b353396d9.json.gz"
   },
   "deltas": [
     {
@@ -272,6 +272,12 @@
       "file": "packs/fe782e7d974dfe22340e3b440b789bc291e15c10ec56c7f19f9af917b79be43d.json.gz",
       "sha256": "fe782e7d974dfe22340e3b440b789bc291e15c10ec56c7f19f9af917b79be43d",
       "bytes": 232865
+    },
+    {
+      "sequence": 31,
+      "file": "packs/f844514cbe0237f2b8d0929a7a5b4b85175442481acc36e32d1dbc3f26e0f9a8.json.gz",
+      "sha256": "f844514cbe0237f2b8d0929a7a5b4b85175442481acc36e32d1dbc3f26e0f9a8",
+      "bytes": 241672
     }
   ]
 }
