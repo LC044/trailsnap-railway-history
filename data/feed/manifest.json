@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "station_dates_version": 1,
-  "sequence": 32,
-  "generated_at": "2026-12-02T19:22:16.334Z",
+  "sequence": 33,
+  "generated_at": "2026-12-04T00:00:57.584Z",
   "metadata": {
-    "query_date": "2026-12-02",
-    "observed_date": "2026-12-02",
+    "query_date": "2026-12-04",
+    "observed_date": "2026-12-04",
     "test_mode": false,
     "replay": false,
     "stations": 3423,
@@ -14,42 +14,29 @@
       "renamed": [],
       "removed": []
     },
-    "enumerated_codes": 15289,
-    "enumerated_train_nos": 11763,
-    "details_ok": 11749,
-    "details_failed": 14,
-    "details_unavailable": 14,
+    "enumerated_codes": 16114,
+    "enumerated_train_nos": 12462,
+    "details_ok": 12461,
+    "details_failed": 1,
+    "details_unavailable": 1,
     "complete": false,
     "gps_stations": 3410,
     "gps_source": "bundled seed (not freshly fetched)",
     "failed_train_nos": [
-      "5l000D323905",
-      "4e000D326304",
-      "5n000D32780X",
-      "58000D329605",
-      "27000D536853",
-      "6t000C482808",
-      "6t000C483702",
-      "6t000C484608",
-      "6t000C485606",
-      "6t000C486100",
-      "6t000C486206",
-      "7600000C5109",
-      "110000C50306",
-      "880000Z3240C"
+      "710000V16200"
     ]
   },
   "coverage": {
     "stations": 3423,
-    "trains": 20250,
-    "trains_with_timetable": 20249
+    "trains": 20293,
+    "trains_with_timetable": 20292
   },
   "snapshot": {
-    "sequence": 32,
-    "file": "packs/4fef64ea04f3c06dae77e8d8bb463d7cbc0f6fc069c28743d9c2aa2f102c03ce.json.gz",
-    "sha256": "4fef64ea04f3c06dae77e8d8bb463d7cbc0f6fc069c28743d9c2aa2f102c03ce",
-    "bytes": 9065210,
-    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-4fef64ea04f3c06dae77e8d8bb463d7cbc0f6fc069c28743d9c2aa2f102c03ce/4fef64ea04f3c06dae77e8d8bb463d7cbc0f6fc069c28743d9c2aa2f102c03ce.json.gz"
+    "sequence": 33,
+    "file": "packs/d77c90b21bac7ae08ff50e83867720ee51fa4c20383f60159cc03defc708a037.json.gz",
+    "sha256": "d77c90b21bac7ae08ff50e83867720ee51fa4c20383f60159cc03defc708a037",
+    "bytes": 9093708,
+    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-d77c90b21bac7ae08ff50e83867720ee51fa4c20383f60159cc03defc708a037/d77c90b21bac7ae08ff50e83867720ee51fa4c20383f60159cc03defc708a037.json.gz"
   },
   "deltas": [
     {
@@ -299,6 +286,12 @@
       "file": "packs/167171dd79aeaa44a2b4e6d70795bd661ec4b061402cece99407bb219aac06ad.json.gz",
       "sha256": "167171dd79aeaa44a2b4e6d70795bd661ec4b061402cece99407bb219aac06ad",
       "bytes": 229249
+    },
+    {
+      "sequence": 33,
+      "file": "packs/ee9aebaafcc7a7bc0f502ec8d58a453892c6d93d496dddb04bf71a9b38a0c447.json.gz",
+      "sha256": "ee9aebaafcc7a7bc0f502ec8d58a453892c6d93d496dddb04bf71a9b38a0c447",
+      "bytes": 290338
     }
   ]
 }
