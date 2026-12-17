@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "sequence": 44,
-  "snapshot_sha256": "eba15974526ca496d4dc868a4ab8305838cdcc84a7f3de14584ecb98b568bdb6",
-  "file": "collector-state-da9d0bcbc3ee02e5a3955b2cbf6132e4a84a2c611916176baeca7b040a75d322.json.gz",
-  "sha256": "da9d0bcbc3ee02e5a3955b2cbf6132e4a84a2c611916176baeca7b040a75d322",
-  "bytes": 12206307
+  "sequence": 45,
+  "snapshot_sha256": "39d28dce3a55487482cf6c666c13c4a6bdbd70011b3f233f79e041fc35825fe4",
+  "file": "collector-state-e72577dec2f765fb6097b8959e9851f1136a9f2245413ee721e51caaad8c693f.json.gz",
+  "sha256": "e72577dec2f765fb6097b8959e9851f1136a9f2245413ee721e51caaad8c693f",
+  "bytes": 12232629
 }

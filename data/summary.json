@@ -1,6 +1,6 @@
 {
-  "query_date": "2026-12-16",
-  "observed_date": "2026-12-16",
+  "query_date": "2026-12-17",
+  "observed_date": "2026-12-17",
   "test_mode": false,
   "replay": false,
   "stations": 3423,
@@ -18,6 +18,6 @@
   "gps_stations": 3410,
   "gps_source": "bundled seed (not freshly fetched)",
   "failed_train_nos": [
-    "560000Z28207"
+    "160000V66800"
   ]
 }

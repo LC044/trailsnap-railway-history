@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "station_dates_version": 1,
-  "sequence": 44,
-  "generated_at": "2026-12-16T12:47:20.068Z",
+  "sequence": 45,
+  "generated_at": "2026-12-17T04:36:16.306Z",
   "metadata": {
-    "query_date": "2026-12-16",
-    "observed_date": "2026-12-16",
+    "query_date": "2026-12-17",
+    "observed_date": "2026-12-17",
     "test_mode": false,
     "replay": false,
     "stations": 3423,
@@ -23,20 +23,20 @@
     "gps_stations": 3410,
     "gps_source": "bundled seed (not freshly fetched)",
     "failed_train_nos": [
-      "560000Z28207"
+      "160000V66800"
     ]
   },
   "coverage": {
     "stations": 3423,
-    "trains": 20696,
-    "trains_with_timetable": 20695
+    "trains": 20705,
+    "trains_with_timetable": 20704
   },
   "snapshot": {
-    "sequence": 44,
-    "file": "packs/eba15974526ca496d4dc868a4ab8305838cdcc84a7f3de14584ecb98b568bdb6.json.gz",
-    "sha256": "eba15974526ca496d4dc868a4ab8305838cdcc84a7f3de14584ecb98b568bdb6",
-    "bytes": 9340919,
-    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-eba15974526ca496d4dc868a4ab8305838cdcc84a7f3de14584ecb98b568bdb6/eba15974526ca496d4dc868a4ab8305838cdcc84a7f3de14584ecb98b568bdb6.json.gz"
+    "sequence": 45,
+    "file": "packs/39d28dce3a55487482cf6c666c13c4a6bdbd70011b3f233f79e041fc35825fe4.json.gz",
+    "sha256": "39d28dce3a55487482cf6c666c13c4a6bdbd70011b3f233f79e041fc35825fe4",
+    "bytes": 9349634,
+    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-39d28dce3a55487482cf6c666c13c4a6bdbd70011b3f233f79e041fc35825fe4/39d28dce3a55487482cf6c666c13c4a6bdbd70011b3f233f79e041fc35825fe4.json.gz"
   },
   "deltas": [
     {
@@ -358,6 +358,12 @@
       "file": "packs/7e6928a38343e56264b6462f74cd8e4b44f53b0e20954c49bf76cde5de310317.json.gz",
       "sha256": "7e6928a38343e56264b6462f74cd8e4b44f53b0e20954c49bf76cde5de310317",
       "bytes": 233082
+    },
+    {
+      "sequence": 45,
+      "file": "packs/d605e94be806cc0028939827662feb02da00e5c399a51e3784a0d87070f73c6f.json.gz",
+      "sha256": "d605e94be806cc0028939827662feb02da00e5c399a51e3784a0d87070f73c6f",
+      "bytes": 253552
     }
   ]
 }
