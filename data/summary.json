@@ -1,6 +1,6 @@
 {
-  "query_date": "2026-12-20",
-  "observed_date": "2026-12-20",
+  "query_date": "2026-12-21",
+  "observed_date": "2026-12-21",
   "test_mode": false,
   "replay": false,
   "stations": 3423,
@@ -9,17 +9,17 @@
     "renamed": [],
     "removed": []
   },
-  "enumerated_codes": 16224,
-  "enumerated_train_nos": 12557,
-  "details_ok": 12554,
+  "enumerated_codes": 15591,
+  "enumerated_train_nos": 12019,
+  "details_ok": 12016,
   "details_failed": 3,
   "details_unavailable": 3,
   "complete": false,
   "gps_stations": 3410,
   "gps_source": "bundled seed (not freshly fetched)",
   "failed_train_nos": [
-    "490000C14606",
-    "88000V759300",
-    "8c000D86940F"
+    "54000G704380",
+    "470000V11500",
+    "5l000G328808"
   ]
 }
