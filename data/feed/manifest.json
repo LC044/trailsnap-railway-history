@@ -1,51 +1,66 @@
 {
   "schema_version": 2,
   "station_dates_version": 1,
-  "sequence": 56,
-  "generated_at": "2026-12-28T02:43:29.304Z",
+  "sequence": 57,
+  "generated_at": "2026-12-29T05:59:05.831Z",
   "metadata": {
-    "query_date": "2026-12-28",
-    "observed_date": "2026-12-28",
+    "query_date": "2026-12-29",
+    "observed_date": "2026-12-29",
     "test_mode": false,
     "replay": false,
-    "stations": 3423,
+    "stations": 3440,
     "station_changes": {
-      "added": [],
+      "added": [
+        "岑溪东",
+        "黄骅港",
+        "巴润别立",
+        "泊头东",
+        "泊头西",
+        "巴彦浩特",
+        "沧州东",
+        "阜城南",
+        "黄骅东",
+        "黄骅南",
+        "惠民",
+        "交河",
+        "济阳",
+        "容县南",
+        "商河",
+        "武邑",
+        "遥墙机场"
+      ],
       "renamed": [],
       "removed": []
     },
-    "enumerated_codes": 15226,
-    "enumerated_train_nos": 11738,
-    "details_ok": 11728,
-    "details_failed": 10,
-    "details_unavailable": 10,
+    "enumerated_codes": 15351,
+    "enumerated_train_nos": 11800,
+    "details_ok": 11793,
+    "details_failed": 7,
+    "details_unavailable": 7,
     "complete": false,
     "gps_stations": 3410,
     "gps_source": "bundled seed (not freshly fetched)",
     "failed_train_nos": [
-      "5600000D4700",
-      "390000D75100",
-      "47000K815600",
-      "550000T14600",
-      "240000T50500",
-      "6e000S151600",
-      "540000V52701",
-      "1800000V9601",
-      "5n000T320600",
-      "24000T672100"
+      "110000Z3280B",
+      "5j000T313200",
+      "250000V48901",
+      "800000V74001",
+      "5l000G123209",
+      "38000C158700",
+      "65000K741400"
     ]
   },
   "coverage": {
-    "stations": 3423,
-    "trains": 30685,
-    "trains_with_timetable": 30677
+    "stations": 3440,
+    "trains": 30899,
+    "trains_with_timetable": 30897
   },
   "snapshot": {
-    "sequence": 56,
-    "file": "packs/113321300f6ef9521eda1fcacc925347cf2a4c90597861f1b9aa941fef50c24f.json.gz",
-    "sha256": "113321300f6ef9521eda1fcacc925347cf2a4c90597861f1b9aa941fef50c24f",
-    "bytes": 14150079,
-    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-113321300f6ef9521eda1fcacc925347cf2a4c90597861f1b9aa941fef50c24f/113321300f6ef9521eda1fcacc925347cf2a4c90597861f1b9aa941fef50c24f.json.gz"
+    "sequence": 57,
+    "file": "packs/ec811041ab1e7e7acbf5991c1e22dbbd0f06467d0d988ec92e7297d1b7b9fbb8.json.gz",
+    "sha256": "ec811041ab1e7e7acbf5991c1e22dbbd0f06467d0d988ec92e7297d1b7b9fbb8",
+    "bytes": 14369616,
+    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-ec811041ab1e7e7acbf5991c1e22dbbd0f06467d0d988ec92e7297d1b7b9fbb8/ec811041ab1e7e7acbf5991c1e22dbbd0f06467d0d988ec92e7297d1b7b9fbb8.json.gz"
   },
   "deltas": [
     {
@@ -439,6 +454,12 @@
       "file": "packs/beb7e8bb5ca994257388b4c3182e90947216e7b9323164fc83eaff38027cd00c.json.gz",
       "sha256": "beb7e8bb5ca994257388b4c3182e90947216e7b9323164fc83eaff38027cd00c",
       "bytes": 4813278
+    },
+    {
+      "sequence": 57,
+      "file": "packs/f6c4da7dacba320edae72dac85d5f6a2760e4b4fd8e10804856828b5c1fdbdbb.json.gz",
+      "sha256": "f6c4da7dacba320edae72dac85d5f6a2760e4b4fd8e10804856828b5c1fdbdbb",
+      "bytes": 937845
     }
   ]
 }
