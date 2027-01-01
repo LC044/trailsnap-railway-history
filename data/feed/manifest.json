@@ -1,85 +1,55 @@
 {
   "schema_version": 2,
   "station_dates_version": 1,
-  "sequence": 59,
-  "generated_at": "2026-12-31T04:44:52.496Z",
+  "sequence": 60,
+  "generated_at": "2027-01-01T04:16:34.039Z",
   "metadata": {
-    "query_date": "2026-12-31",
-    "observed_date": "2026-12-31",
+    "query_date": "2027-01-01",
+    "observed_date": "2027-01-01",
     "test_mode": false,
     "replay": false,
     "stations": 3440,
     "station_changes": {
       "added": [],
-      "renamed": [],
+      "renamed": [
+        {
+          "telecode": "FAS",
+          "from": "福安",
+          "to": "福安南"
+        }
+      ],
       "removed": []
     },
-    "enumerated_codes": 17594,
-    "enumerated_train_nos": 13755,
-    "details_ok": 13711,
-    "details_failed": 44,
-    "details_unavailable": 44,
+    "enumerated_codes": 17318,
+    "enumerated_train_nos": 13485,
+    "details_ok": 13477,
+    "details_failed": 8,
+    "details_unavailable": 8,
     "complete": false,
     "gps_stations": 3410,
     "gps_source": "bundled seed (not freshly fetched)",
     "failed_train_nos": [
-      "760000G23901",
-      "4f0000G37002",
-      "76000G358104",
-      "4a0000G65900",
-      "76000G85010L",
-      "760000D11602",
-      "76000D570600",
-      "77000D573100",
-      "76000000D800",
-      "6t000C721800",
-      "27000K163400",
-      "77000K221800",
-      "76000K224400",
-      "71000K826800",
-      "71000K837000",
-      "71000K838600",
-      "4f0000K95401",
-      "770000Z22003",
-      "760000Z55801",
-      "78000T133200",
-      "4f000T200800",
-      "76000T221000",
-      "4f000T223900",
-      "4f0000T31600",
-      "760000T37300",
-      "77000T402500",
-      "71000T483900",
-      "770000T80100",
-      "410000T93300",
-      "770000V17300",
-      "71000V113801",
-      "77000V117101",
-      "7m0000V48800",
-      "770000V51700",
-      "760000V54600",
-      "77000V652900",
-      "8i000V758300",
-      "76000000V800",
-      "76000G144100",
-      "76000G184003",
-      "77000G571000",
-      "76000D586800",
-      "76000D587100",
-      "76000D588100"
+      "49000D864600",
+      "6a000C215900",
+      "6t000C720301",
+      "24000K449308",
+      "24000G131301",
+      "53000G174700",
+      "63000T637800",
+      "77000T868200"
     ]
   },
   "coverage": {
     "stations": 3440,
-    "trains": 32664,
-    "trains_with_timetable": 32659
+    "trains": 33310,
+    "trains_with_timetable": 33304
   },
   "snapshot": {
-    "sequence": 59,
-    "file": "packs/e90338a48874a620a242e629047df91dea4c063e1dbbd76c736c019eaf8302f0.json.gz",
-    "sha256": "e90338a48874a620a242e629047df91dea4c063e1dbbd76c736c019eaf8302f0",
-    "bytes": 14959870,
-    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-e90338a48874a620a242e629047df91dea4c063e1dbbd76c736c019eaf8302f0/e90338a48874a620a242e629047df91dea4c063e1dbbd76c736c019eaf8302f0.json.gz"
+    "sequence": 60,
+    "file": "packs/ebbbf2591a929f8a82d48eb886019ec5036c883e25873c70d9db9014983c3015.json.gz",
+    "sha256": "ebbbf2591a929f8a82d48eb886019ec5036c883e25873c70d9db9014983c3015",
+    "bytes": 15181630,
+    "url": "https://github.com/LC044/trailsnap-railway-history/releases/download/snapshot-v2-ebbbf2591a929f8a82d48eb886019ec5036c883e25873c70d9db9014983c3015/ebbbf2591a929f8a82d48eb886019ec5036c883e25873c70d9db9014983c3015.json.gz"
   },
   "deltas": [
     {
@@ -491,6 +461,12 @@
       "file": "packs/550fa6b0ff9577d262cce8c89180a4f33b734e5904253ebbca6be41dee2a3ce7.json.gz",
       "sha256": "550fa6b0ff9577d262cce8c89180a4f33b734e5904253ebbca6be41dee2a3ce7",
       "bytes": 785498
+    },
+    {
+      "sequence": 60,
+      "file": "packs/b7e21ededaecfc7697d391892a7808f9f6d5abf1868018b14517e1de11a44321.json.gz",
+      "sha256": "b7e21ededaecfc7697d391892a7808f9f6d5abf1868018b14517e1de11a44321",
+      "bytes": 530779
     }
   ]
 }
