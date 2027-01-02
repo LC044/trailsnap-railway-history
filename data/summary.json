@@ -1,36 +1,25 @@
 {
-  "query_date": "2027-01-01",
-  "observed_date": "2027-01-01",
+  "query_date": "2027-01-02",
+  "observed_date": "2027-01-02",
   "test_mode": false,
   "replay": false,
   "stations": 3440,
   "station_changes": {
     "added": [],
-    "renamed": [
-      {
-        "telecode": "FAS",
-        "from": "福安",
-        "to": "福安南"
-      }
-    ],
+    "renamed": [],
     "removed": []
   },
-  "enumerated_codes": 17318,
-  "enumerated_train_nos": 13485,
-  "details_ok": 13477,
-  "details_failed": 8,
-  "details_unavailable": 8,
+  "enumerated_codes": 16664,
+  "enumerated_train_nos": 12911,
+  "details_ok": 12908,
+  "details_failed": 3,
+  "details_unavailable": 3,
   "complete": false,
   "gps_stations": 3410,
   "gps_source": "bundled seed (not freshly fetched)",
   "failed_train_nos": [
-    "49000D864600",
-    "6a000C215900",
-    "6t000C720301",
-    "24000K449308",
-    "24000G131301",
-    "53000G174700",
-    "63000T637800",
-    "77000T868200"
+    "110000Z3280B",
+    "1g0000T77300",
+    "570000V79000"
   ]
 }
